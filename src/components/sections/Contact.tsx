@@ -45,8 +45,9 @@ export function Contact() {
             setCopied(true);
 
             window.setTimeout(() => setCopied(false), 2000);
-        } catch {
-            window.location.href = `mailto:${socials.email}`;
+        } catch (error) {
+            console.error("Failed to copy email:", error);
+            setCopied(false);
         }
     };
 
