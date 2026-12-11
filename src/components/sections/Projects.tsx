@@ -1,6 +1,6 @@
 
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
+// import { ArrowUpRight } from "lucide-react";
 import { projects } from "../../data/projects";
 import { ProjectCard } from "../ui/ProjectCard";
 
@@ -18,7 +18,7 @@ export function Projects() {
                     <div>
                         <span className="inline-flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-neutral-500 dark:text-neutral-400 sm:text-xs">
                             <span className="h-[2px] w-7 bg-lime-500 dark:bg-lime-400" />
-                            Selected work / 2025—2026
+                            Projects
                         </span>
 
                         <h2 className="mt-5 font-['Space_Grotesk',sans-serif] text-[clamp(2.8rem,7vw,5.5rem)] font-bold leading-[0.98] tracking-[-0.075em]">
@@ -62,7 +62,7 @@ export function Projects() {
                 </motion.div>
 
                 {/* Section footer */}
-                <div className="mt-10 flex flex-col gap-4 border-t border-neutral-900/10 pt-6 dark:border-white/10 sm:flex-row sm:items-center sm:justify-between">
+                {/* <div className="mt-10 flex flex-col gap-4 border-t border-neutral-900/10 pt-6 dark:border-white/10 sm:flex-row sm:items-center sm:justify-between">
                     <p className="max-w-xl text-xs leading-6 text-neutral-500 dark:text-neutral-400 sm:text-sm">
                         Some projects are company-owned products. Public demos
                         and repositories are linked only when available.
@@ -79,7 +79,7 @@ export function Projects() {
                             className="transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                         />
                     </a>
-                </div>
+                </div> */}
             </div>
         </section>
     );
